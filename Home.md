@@ -51,3 +51,8 @@ hình ảnh chức năng camera quan sát không dây vt-6300A
 - Ipad: xem 9 kênh độc lập. SuperMeye ghi hình trực tiếp vào Ipad
  
 - Sử dụng: Trong nhà, ngoài trời, quan sát Ngày/Đêm
+**Công Ty TNHH TM-DV An Thành Phát**
+Đơn vị thi công lắp đặt hệ thống camera quan sát chuyên nghiệp
+Trụ Sở:  51 Lũy Bán Bích, P. Tân Thới Hòa, Q.Tân Phú, TP.HCM
+Chi Nhánh 2:  152 Ung Văn Khiêm, P25, Bình Thạnh
+Điện Thoại:  (08) 6688.4949  Hotline:  0938.11.23.99
